@@ -5,16 +5,25 @@ dg-publish: true
 ---
 
 
-## Thesis
+## 2026/12/02
 
-- [x] Check whether random forest will work out with the full Amazon spread - see if I observe the same pattern that Flores did with rainfall across savannas and forests ✅ 2026-09-10
-- [x] Build first predictive model of regrowth given the asymptote submodel with climate change ✅ 2026-09-10
-- [ ] Make the first prediction maps
-- [ ] Write paper - the climate change future scenarios will affect the carbon sequestration potential of the Amazon
+Voltando ao código de mudança climática.
 
+O que já foi feito:
+- importar dados do CMIP6
+- organizar alinhamento e exportação de csv
+O que falta fazer:
+- Mapas da asíntota nos cenários diferentes
+- Usar os dados de cada cenário para fazer gráficos de projeção de cada combinação de 3 cenários de mudança de terra e 3 cenários de mudança climática
 
+Preciso exportar o csv com:
+1) as informações gerais de cada ponto
+2) as projeções de terra
+3) as projeções de clima
 
+de maneira que seja fácil depois cortar e colar de um pro outro.
 
+Potentially I will also need to export 
 ## 2026/11/11
 
 Planning for the next two days at home.

@@ -8,5 +8,6 @@
     "dataview_width",
     "obsidian"
   ],
-  "showViewHeader": true
+  "showViewHeader": true,
+  "showRibbon": true
 }
