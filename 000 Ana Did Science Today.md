@@ -24,6 +24,24 @@ Preciso exportar o csv com:
 de maneira que seja fácil depois cortar e colar de um pro outro.
 
 Potentially I will also need to export 
+
+## 2026/12/03
+Could be interesting to have a lower bound of disturbance to indicate that there is more than expected.
+
+frontiers in forest and global change
+environmental research letters
+ecological applications
+journal of applied ecology
+
+
+panama deforestation model
+
+panama regrowth model (with ages for dry forests based on bulc-d)
+
+comparisons between mapbiomas and eu tmf (including disturbed forest biomass differences)
+
+
+
 ## 2026/11/11
 
 Planning for the next two days at home.
