@@ -33,11 +33,6 @@ environmental research letters
 ecological applications
 journal of applied ecology
 
-
-panama deforestation model
-
-panama regrowth model (with ages for dry forests based on bulc-d)
-
 comparisons between mapbiomas and eu tmf (including disturbed forest biomass differences)
 
 
