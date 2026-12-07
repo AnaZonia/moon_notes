@@ -25,13 +25,20 @@ de maneira que seja fácil depois cortar e colar de um pro outro.
 
 Potentially I will also need to export 
 
+´
+
+Check whether it makes sense that ESA CCI would catch biomass disturbance  (partial logging)
+
+
 ## 2026/12/03
 Could be interesting to have a lower bound of disturbance to indicate that there is more than expected.
 
 frontiers in forest and global change
 environmental research letters
+conservation letters
 ecological applications
 journal of applied ecology
+
 
 comparisons between mapbiomas and eu tmf (including disturbed forest biomass differences)
 
