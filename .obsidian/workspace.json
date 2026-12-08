@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "000 Ana Did Science Today.md",
+                "file": "Postdoc possibilities.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "000 Ana Did Science Today"
+              "title": "Postdoc possibilities"
             }
           }
         ]
@@ -90,8 +90,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 278.5,
-    "collapsed": true
+    "width": 278.5
   },
   "right": {
     "id": "6dd32e945d853b19",
@@ -108,7 +107,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "000 Ana Did Science Today.md",
+                "file": "Postdoc possibilities.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -233,7 +232,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "000 Ana Did Science Today.md",
+                "file": "Postdoc possibilities.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -264,11 +263,12 @@
   "active": "fbbb2f293fa1374c",
   "lastOpenFiles": [
     "001 The Bridge.md",
-    "Rolling ideas.md",
-    "Personal Statements.md",
+    "Postdoc possibilities.md",
     "Conferences and Funding.md",
+    "Rolling ideas.md",
     "003 People and Networks.md",
     "000 Ana Did Science Today.md",
+    "Personal Statements.md",
     "year - 1.md",
     "Files/000 Ana Did Science Today-57.png",
     "Files/000 Ana Did Science Today-56.png",
@@ -298,7 +298,6 @@
     "Mateus Macul.md",
     "Diogo Ferraz e Castro.md",
     "PANGEA - PAN tropical investigation of bioGeochemistry and Ecological Adaptation.md",
-    "INPA.md",
     "Floresta Aleatória/Untitled.base",
     "Floresta Aleatória/R Stats.base",
     "Files/Ana Did Science Today.pdf",

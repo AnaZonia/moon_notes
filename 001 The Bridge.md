@@ -7,6 +7,7 @@ dg-home: true
 - [[Conferences and Funding]]
 - [[Rolling Ideas]]
 - [[Personal Statements]]
+- [[Postdoc possibilities]]
 
 1. [[000 Chapter 1 - Predicting Regrowth in Brazil]]
 2. [[000 Chapter 2 - Predicting Regrowth in Panama]]
