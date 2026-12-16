@@ -7,7 +7,7 @@ dg-publish: true
 
 Removi o código que foi usado para verificar os pixels que provavelmente tem alguma perturbação de floresta.
 
-Havia importado os dados TEMPORARY_time_since_mature_biomass para verificar até onde 
+Havia importado os dados TEMPORARY_time_since_mature_biomass para verificar a biomassa mais alta das florestas que tinham pouco historico de uso de terra.
 
 Nota -  organização ajuda, mas também é bom tomar café/pastilhas de cafeína para trabalhar.
 
