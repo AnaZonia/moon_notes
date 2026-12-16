@@ -29,3 +29,28 @@ https://www.researchgate.net/profile/Marcelo-Tabarellihttps://www.researchgate.n
 Canada
 Anand
 https://anand-lab-globalecochange.uoguelph.ca/research/
+
+| Rank           | Researcher             | City                                                                   | Research fit |
+| -------------- | ---------------------- | ---------------------------------------------------------------------- | ------------ |
+| 1              | Johanne Pelletier      | Montreal                                                               | Excellent    |
+| 2              | Étienne Laliberté      | Montreal                                                               | Excellent    |
+| 3              | Margaret Kalacska      | Montreal                                                               | Very good    |
+| 4              | Angela Kross           | Montreal                                                               | Very good    |
+| 5              | Juha Metsaranta        | Ottawa                                                                 | Very good    |
+| 6              | Oliver Sonnentag       | Montreal                                                               | Good         |
+| 7              | Liliana Perez          | Montreal                                                               | Good         |
+| 8              | Koreen Millard         | Ottawa                                                                 | Good         |
+| 9              | Federico Riva          | Ottawa                                                                 | Moderate     |
+| Priority       | Researcher             | Reason                                                                 |              |
+| 1              | Madhur Anand           | Direct overlap with Brazilian forest datasets and ecological modelling |              |
+| 2              | Ceres Barros           | Forest disturbance, predictive ecology and modelling                   |              |
+| 3              | John Caspersen         | Forest carbon, remote sensing and modelling                            |              |
+| 4              | Navin Ramankutty       | Land-use change and agricultural expansion                             |              |
+| 5              | Peter Deadman          | Brazilian Amazon land-use modelling                                    |              |
+| 6              | Margaret Kalacska      | Remote sensing and environmental monitoring                            |              |
+| Researcher     | Institution            | Potential overlap                                                      |              |
+| John Caspersen | University of Toronto  | Forest carbon, remote sensing, forest modelling                        |              |
+| Patrick James  | University of Toronto  | Spatial ecology, forest landscape dynamics                             |              |
+| Peter Deadman  | University of Waterloo | Land-use change modelling, Brazilian Amazon                            |              |
+| Mark Poesch    | University of Alberta  | Amazonian ecology and environmental change                             |              |
+**André Lacerda**
