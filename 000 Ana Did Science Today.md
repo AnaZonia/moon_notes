@@ -3,6 +3,11 @@ up:
   - "[[001 The Bridge]]"
 dg-publish: true
 ---
+## 2026/12/21
+
+
+
+
 ## 2026/12/16
 
 Removi o código que foi usado para verificar os pixels que provavelmente tem alguma perturbação de floresta.
